@@ -1,6 +1,7 @@
 ## Table of Contents
 * [Get all coupons](https://github.com/SoftwareForScience/student-saver/wiki/_new#get-all-coupon-sites)
 * [Search for coupon](https://github.com/SoftwareForScience/student-saver/wiki/_new#search-for-coupon)
+* [Create Coupon]()
 
 ### Get all coupons
 `GET /sites`
@@ -80,4 +81,34 @@ Content-Type: application/json
     "updatedAt": "2020-02-25T11:34:08.000Z"
   }
 ]
+```
+
+### Create Coupon
+`POST /sites`
+
+##### Parameters
+| Name                    | Type   | Description                                    |
+|-------------------------|--------|------------------------------------------------|
+| site_name               | string | Name of the brand or site                      |
+| url                     | string | Link to the student discount page              |
+| description             | string | Description of discount                        |
+| discount_requirements   | string | Requirements for getting discount (optional)   |
+
+##### Response
+```
+Status: 201 Created
+Content-Type: application/json
+```
+
+```
+{
+  "id": 12,
+  "site_name": "Google",
+  "url": "https://google.com",
+  "thumbnail": null,
+  "description": "20% faster search as student.",
+  "discount_requirements": "Need a school e-mail.",
+  "updatedAt": "2020-02-25T12:35:28.771Z",
+  "createdAt": "2020-02-25T12:35:28.771Z"
+}
 ```
