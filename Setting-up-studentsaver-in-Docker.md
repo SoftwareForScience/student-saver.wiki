@@ -21,7 +21,7 @@ In the backend folder listed on this github page you will need to configure the 
 
 port of your mysql server: `env DB_PORT=`
 ip or hostname of your mysql server: `env DB_HOST=`
-password of you mysql server: `env `DB_PASSWORD=``
+password of you mysql server: `env DB_PASSWORD=`
 username of you mysql server: `env DB_USER=`
 database name of you mysql server: `env DB_NAME=`
 
