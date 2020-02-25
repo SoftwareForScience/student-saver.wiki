@@ -1,7 +1,7 @@
 ## Table of Contents
 * [Get all coupons](https://github.com/SoftwareForScience/student-saver/wiki/_new#get-all-coupon-sites)
 * [Search for coupon](https://github.com/SoftwareForScience/student-saver/wiki/_new#search-for-coupon)
-* [Create Coupon]()
+* [Create Coupon](https://github.com/SoftwareForScience/student-saver/wiki/API-Documentation/_edit#create-coupon)
 
 ### Get all coupons
 `GET /sites`
@@ -100,7 +100,7 @@ Status: 201 Created
 Content-Type: application/json
 ```
 
-```
+```javascript
 {
   "id": 12,
   "site_name": "Google",
