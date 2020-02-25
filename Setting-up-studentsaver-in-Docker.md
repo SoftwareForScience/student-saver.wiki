@@ -11,7 +11,7 @@
 * Mysql database that runs in a container (https://hub.docker.com/_/mysql)
 * Network connection between the two containers (the API needs a connection to a database for it to work)
 
-### setup
+### Installation
 
-studentsaver is build 
+studentsaver is made out of three components: The backend, The front-end and The database. We recommend to containerize everything so you will need to run three containers in total, one container for each component. 
 
