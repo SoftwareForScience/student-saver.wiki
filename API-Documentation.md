@@ -97,6 +97,7 @@ Content-Type: application/json
 | Name                    | Type   | Description                                    |
 |-------------------------|--------|------------------------------------------------|
 | site_name               | string | Name of the brand or site                      |
+| product_name            | string | Name of the discounted product (optional)      |
 | url                     | string | Link to the student discount page              |
 | description             | string | Description of discount                        |
 | discount_requirements   | string | Requirements for getting discount (optional)   |
