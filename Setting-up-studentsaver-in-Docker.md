@@ -25,6 +25,12 @@ In the backend folder listed on this github page you will need to configure the 
 ##### username of you mysql server: `env DB_USER=`
 ##### database name of you mysql server: `env DB_NAME=`
 
+After configuring the dockerfile you can start building it. to start building the docker image you will need to run the following command on you machine where docker engine runs on: 
+
+##### `docker build -t ellis .`
+
+##### `docker run -p 3000:3000 -e db_host="83.85.220.177" -e db_password="studento7" ellis`
+
 #### Front end container
 
 
