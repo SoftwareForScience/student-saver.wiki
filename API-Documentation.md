@@ -1,9 +1,11 @@
 ## Table of Contents
-* [Get all coupons](https://github.com/SoftwareForScience/student-saver/wiki/_new#get-all-coupon-sites)
-* [Search for coupon](https://github.com/SoftwareForScience/student-saver/wiki/_new#search-for-coupon)
-* [Create Coupon](https://github.com/SoftwareForScience/student-saver/wiki/API-Documentation/_edit#create-coupon)
+* [Get all discounts](#get-all-discounts)
+* [Search for discount](#search-for-discount)
+* [Create discount entry](#create-discount-entry)
+* [Upvote/downvote coupon](#upvotedownvote-discount)
+* [Revert upvote/downvote coupon](#revert-upvotedownvote-discount)
 
-### Get all coupons
+### Get all discounts
 `GET /sites`
 
 ##### Response
@@ -43,8 +45,13 @@ Content-Type: application/json
 ]
 ```
 
-### Search for coupon
+### Search for discount
 `GET /sites/search?query=:query`
+
+##### Parameters
+| Name   | Type   | Description  |
+|--------|--------|--------------|
+| query  | string | Search query |
 
 ##### Response
 ```
@@ -83,7 +90,7 @@ Content-Type: application/json
 ]
 ```
 
-### Create Coupon
+### Create discount entry
 `POST /sites`
 
 ##### Parameters
@@ -111,4 +118,32 @@ Content-Type: application/json
   "updatedAt": "2020-02-25T12:35:28.771Z",
   "createdAt": "2020-02-25T12:35:28.771Z"
 }
+```
+
+### Upvote/downvote discount
+`PUT /sites/:id/upvote|downvote`
+
+##### Parameters
+| Name | Type | Description |
+|------|------|-------------|
+| id   | int  | Discount ID |
+
+##### Response
+```
+Status: 200 OK
+Content-Type: application/json
+```
+
+### Revert upvote/downvote discount
+`PUT /sites/:id/upvote|downvote/revert`
+
+##### Parameters
+| Name | Type | Description |
+|------|------|-------------|
+| id   | int  | Discount ID |
+
+##### Response
+```
+Status: 200 OK
+Content-Type: application/json
 ```
