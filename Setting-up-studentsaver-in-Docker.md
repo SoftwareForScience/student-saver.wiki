@@ -13,5 +13,18 @@
 
 ### Installation
 
-studentsaver is made out of three components: The backend, The front-end and The database. We recommend to containerize everything so you will need to run three containers in total, one container for each component. 
+studentsaver is made out of three components: The backend, The front-end and The database. We recommend to containerize everything so you will need to run three containers in total, one container for each component. As listed in the prerequisite we assume you already have a working mysql container. lets start with the backend container.
+
+#### Backend container
+
+In the backend folder listed on this github page you will need to configure the dockerfile to meet your specifications. In the dockerfile the "env" are variables that needs to match with your mysql server so
+
+port of your mysql server: env DB_PORT=
+ip or hostname of your mysql server: env DB_HOST=
+password of you mysql server: env DB_PASSWORD=
+username of you mysql server: env DB_USER=
+database name of you mysql server: env DB_NAME=
+
+#### Front end container
+
 
