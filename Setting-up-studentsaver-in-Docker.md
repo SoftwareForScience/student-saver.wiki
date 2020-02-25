@@ -29,7 +29,7 @@ After configuring the dockerfile you can start building it. to start building th
 
 ##### `docker build -t ellis .`
 
-After building the imdage you need to run the image. we use port 3000:3000 for our api traffic
+After building the image you need to run the image as a container. We use port 3000:3000 for all our api traffic but you can change that ofcourse
 
 ##### `docker run -p 3000:3000 -e db_host="83.85.220.177" -e db_password="studento7" ellis`
 
