@@ -29,6 +29,8 @@ After configuring the dockerfile you can start building it. to start building th
 
 ##### `docker build -t ellis .`
 
+After building the imdage you need to run the image. we use port 3000:3000 for our api traffic
+
 ##### `docker run -p 3000:3000 -e db_host="83.85.220.177" -e db_password="studento7" ellis`
 
 #### Front end container
