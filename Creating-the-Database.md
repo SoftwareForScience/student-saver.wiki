@@ -16,7 +16,7 @@ before you create the database you should set the envs so that the connection to
 
 #### To create the database you will need to run a js script that creates tables in the empty database
 in student-saver\backend\migrations folder you can find the script named 20200224124257-create-site.js
-to run the script you can use the command: sequelize db:migrate and sequelize db:seed:all to create the database.
+to run the script you can use the command: `sequelize db:migrate` and `sequelize db:seed:all` to create the database.
 
 
 
