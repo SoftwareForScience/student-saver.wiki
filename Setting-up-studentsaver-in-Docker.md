@@ -28,11 +28,13 @@ In the backend folder listed on this github page you will need to configure the 
 After configuring the dockerfile you can start building it. To start building the docker image you will need to run the following command on you machine where docker engine runs on: 
 
 ##### `docker build -t ellis .`
+`-t elis` is a tag that gives a name to the image that you are building
 
 After building the image you need to run the image as a container. We use port 3000:3000 for all our api traffic but you can change that ofcourse
 
-##### `docker run -p 3000:3000 -e db_host="83.85.220.177" -e db_password="studento7" ellis`
+##### `docker run -p 3000:3000 ellis`
 
 #### Front end container
+
 
 
