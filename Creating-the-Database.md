@@ -18,6 +18,5 @@ before you create the database you should set the envs so that the connection to
 in student-saver\backend\migrations folder you can find the script named 20200224124257-create-site.js
 to run the script you can use the command: `sequelize db:migrate` and `sequelize db:seed:all` to create the database.
 
-
-
-
+To give you a visual view of the database you can look at the ERD below:
+![](https://cdn.discordapp.com/attachments/681445623852957701/682185820752576544/erd.png)
