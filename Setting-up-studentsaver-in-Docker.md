@@ -32,9 +32,12 @@ After configuring the dockerfile you can start building it. To start building th
 
 After building the image you need to run the image as a container. We use port 3000:3000 for all our api traffic but you can change that ofcourse
 
-##### `docker run -p 3000:3000 ellis`
+##### `docker run -p 3000:3000 ellis`  
+
+After you run this command the api should be active from the containers ip: localhost:3000
 
 #### Front end container
 
+When the api is running you can move to the front end component. The dockerfile of the front end consists of multiple stages. stage 0 is for running nodejs and stage 1 is for serving the webcontent. the only thing you need to do is building the image with the following command: `docker build -t vladimir`
 
 
