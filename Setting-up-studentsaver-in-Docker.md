@@ -39,5 +39,6 @@ After you run this command the api should be active from the containers ip: loca
 #### Front end container
 
 When the api is running you can move to the front end component. The dockerfile of the front end consists of multiple stages. stage 0 is for running nodejs and stage 1 is for serving the webcontent. the only thing you need to do is building the image with the following command: `docker build -t vladimir`
-
+#### importent note: 
+and run the image with the following command: docker run -p 3001:80 vladimir
 
