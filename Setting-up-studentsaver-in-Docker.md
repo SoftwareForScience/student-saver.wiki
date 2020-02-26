@@ -1,9 +1,6 @@
 ## Table of Contents
 1. [Prerequisite](#prerequisite)
 2. [Installation](#search-for-discount)
-3. [Create discount entry](#create-discount-entry)
-4. [Upvote/downvote coupon](#upvotedownvote-discount)
-5. [Revert upvote/downvote coupon](#revert-upvotedownvote-discount)
 
 ### Prerequisite
 
