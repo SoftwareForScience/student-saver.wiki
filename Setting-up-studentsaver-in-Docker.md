@@ -29,7 +29,7 @@ After configuring the dockerfile you can start building it. To start building th
 #### importent note: You will need to run the docker build command inside the backend folder where the dockerfile is residing.
 After building the image you need to run the image as a container. We use port 3000:3000 for all our api traffic but you can change that ofcourse
 
-##### `docker run -p 3000:3000 ellis`  
+##### `docker run -d -p 3000:3000 ellis`  
 
 After you run this command the api should be active from the containers ip: localhost:3000
 
