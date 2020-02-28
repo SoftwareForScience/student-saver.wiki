@@ -5,6 +5,8 @@
 * [Upvote/downvote coupon](#upvotedownvote-discount)
 * [Revert upvote/downvote coupon](#revert-upvotedownvote-discount)
 
+API endpoint: https://api.schroeff.com/
+
 ### Get all discounts
 `GET /sites`
 
